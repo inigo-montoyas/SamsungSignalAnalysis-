@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Network Diagnostics</string>
+
+    <!-- Nav -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="monitor_toggle_label">Network Monitoring</string>
+    <string name="drops_7d">Call Drops (7d)</string>
+    <string name="failures_7d">Setup Failures (7d)</string>
+    <string name="most_common_cause">Most Common Root Cause</string>
+
+    <!-- Logs tabs -->
+    <string name="tab_drops">Call Drops</string>
+    <string name="tab_failures">Setup Failures</string>
+
+    <!-- Settings -->
+    <string name="backend_url_hint">Backend URL</string>
+    <string name="save">Save</string>
+    <string name="upload_now">Upload to Cloud</string>
+    <string name="export_logs">Export Logs</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="export_json">Export JSON</string>
+    <string name="clear_all_data">Clear All Data</string>
+
+    <!-- Notifications -->
+    <string name="notif_monitor_title">Network Monitor Active</string>
+    <string name="notif_monitor_body">Monitoring calls and signal in background</string>
+</resources>
